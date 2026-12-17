@@ -1,0 +1,30 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: ecommerce
+  description: gestión de carritos de compra y checkouts
+spec:
+  owner: group:default/equipo-plataforma
+---
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: carrito-compra-2-components
+  description: Ubicaciones de componentes de carrito-compra-2.
+spec:
+  type: url
+  targets:
+  - ./services/java-spring-boot/catalog-info.yaml
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: carrito-compra-2-api
+  description: Contrato API de carrito-compra-2.
+spec:
+  type: openapi
+  lifecycle: developing
+  owner: group:default/equipo-plataforma
+  system: ecommerce
+  definition:
+    $text: ./docs/openapi.yaml

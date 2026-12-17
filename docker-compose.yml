@@ -1,0 +1,3 @@
+services:
+  java-spring-boot:
+    build: ./services/java-spring-boot

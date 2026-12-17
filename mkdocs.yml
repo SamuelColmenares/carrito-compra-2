@@ -1,0 +1,4 @@
+site_name: carrito-compra-2
+docs_dir: docs
+nav:
+  - Inicio: index.md
